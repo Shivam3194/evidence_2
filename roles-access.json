@@ -1,0 +1,22 @@
+{
+  "roles": [
+    {
+      "id": "station_associate",
+      "name": "Station Associate",
+      "api_roles": ["IAM_TEC_SUP_L1", "IAM_STATION_ASSOCIATE"],
+      "routes": ["/", "/bar-chart"]
+    },
+    {
+      "id": "station_manager",
+      "name": "Station Manager",
+      "api_roles": ["IAM_TEC_SUP_L3", "IAM_STATION_MANAGER"],
+      "routes": ["/bar-chart"]
+    },
+    {
+      "id": "central_operation",
+      "name": "Central Operation",
+      "api_roles": ["IAM_CENTRAL_OPS", "IAM_CENTRAL_OPERATION"],
+      "routes": ["/new-page", "/us-map"]
+    }
+  ]
+}
